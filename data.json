@@ -1,0 +1,108 @@
+{
+  "config": {
+    "name": "Akane Le Hub",
+    "version": "1.1.0",
+    "lastUpdated": "2023-10-27T12:00:00.000Z",
+    "legal": {
+      "companyName": "Akane Patrimoine SAS",
+      "siren": "888 888 888",
+      "address": "6 Place de la Madeleine, 75008 Paris",
+      "email": "contact@akane-patrimoine.com",
+      "director": "Jean-Philippe Akane",
+      "host": "GitHub Pages / Netlify"
+    }
+  },
+  "partners": [
+    {
+      "id": "part_interinvest",
+      "name": "Inter Invest",
+      "url": "https://www.inter-invest.fr/connexion",
+      "logo": "https://logo.clearbit.com/inter-invest.fr",
+      "favorite": true
+    },
+    {
+      "id": "part_primonial_cgpi",
+      "name": "Primonial CGPI",
+      "url": "https://auth.primonial.fr/auth/realms/REALM-PRIMONIAL-CGPI/protocol/openid-connect/auth?client_id=api-hub&redirect_uri=https%3A%2F%2Fpartenaires.primonial.fr%2F%23%2F&state=f547a925-9e5d-4bdc-8a1b-e09699164e31&response_mode=fragment&response_type=code&scope=openid&nonce=c22491e5-3ed1-45bf-840d-f4eea8e63f79",
+      "logo": "https://logo.clearbit.com/primonial.fr",
+      "favorite": true
+    },
+    {
+      "id": "part_cardif",
+      "name": "Finagora (Cardif)",
+      "url": "https://finagora.cardif.fr/fr/web/finagora/login",
+      "logo": "https://logo.clearbit.com/cardif.fr",
+      "favorite": true
+    },
+    {
+      "id": "part_lecloud",
+      "name": "Le Cloud (Primonial)",
+      "url": "https://auth2.primonial.fr/auth/realms/clhub/protocol/openid-connect/auth?client_id=app-web-lecloud&response_type=code&scope=openid%20email%20profile&redirect_uri=https%3A//lecloud.lofficebyprimonial.fr/openid-connect/keycloak&state=2Mq7QwkBLYqyLekbeSg9i7UU-OSacTomF4ivjvSRHRQ",
+      "logo": "https://logo.clearbit.com/primonialreim.com",
+      "favorite": true
+    },
+    {
+      "id": "part_o2s",
+      "name": "O2S (Harvest)",
+      "url": "https://auth.harvest.fr/auth/realms/AppUsers/protocol/openid-connect/auth?client_id=o2s-app&state=e4b4f8bafee718e83aee39814654f7b4b80c57c49fa8b6a0cad0dce91f92c884&redirect_uri=https%3A%2F%2Fwww.office2s.com%2Foffice2s%2F&response_type=code",
+      "logo": "https://logo.clearbit.com/harvest.fr",
+      "favorite": true
+    },
+    {
+      "id": "part_swisslife",
+      "name": "SwissLife / Eres",
+      "url": "https://adfs.swisslife.fr/adfs/ls/?SAMLRequest=fZHLbsIwEEX3%2FYrIeyexSyC1SBAqQkJtNzy66AaZZEItxXbqcfr6%2BppQJLrpxpJHd%2BbOnDudfeo2egeHypqCsDglEZjK1socC7LbLmlOZuXNFKVueSfmvX81a3jrAX00RwTnQ9%2B9NdhrcBtw76qC3fqxIK%2FedyiSBFtGO6XT8DpbxzIMiKGnFRjvZEtZLLX8tsHxaJS3cWV1Mnglqu4cYBdGA4kWwU8Z6YclL6Nl3WCMHwqxVQ3EjRsqSYsJiVaLguzvDoeqrvKG5jC6paNxPqKSsQnNOQeZSc4mBxakiD2sDHppfEF4yjPKUsrvtiwT6UikWczH2QuJni%2BQ%2BAlSwGZQnLEUpHdGWIkKhZEaUPhKbOZPjyJIRbjb28q2pDxTFIOhi5bWaen%2F7z1VVE2bQSoCM%2BW%2F%2Fnj%2F3y4vCZHyJDujFr%2BsBXbiOon9Ub%2BNJXuoF9PketHy9%2Fs3%2FfIH&RelayState=H4sIAAAAAAAAAE2Q3W6jMBCF38XXMYnNn-EuKs02JOkWJbTRripkjE0gBvOXoGa1777Tu70ZfdJ854w0fxBHIZI3LGQ7DVxjkpVN73GyKyK0QDks19HmCCgAXSkLh4nGvgp2u971pIhyHCLqFoQChMs0dWO4XM7zbI1zNY66UtK00lLDknfVUpuy-nYluMIUElABHteHPWCJwt_IdLKtCvS5QBfY3O7C9fjHOUmVeTllz_Hwuo8O9WPTs5l2md7UXypbc1WRFAoqSOBE61992s1n38192u_iW3yN78dLetq_l_Xafu5l8_L1NEYOJOrv69T1AK-ATfYzEV0Sky0LTulb-bpLksPxPKXbx9uh4lH-Q3w8UukovYWEhsSoCe6qZgVzMIXFb9PF-v-dFm_4w7TClG01GUuYBoINConvEd9dUcddoA6FiutRLtAAjbZaedTOXSxyVmBH0QAHPuWYuoQJGVDmMQUdE6hZkOeiEExhJh0bOx5zMCfEx4xSyV1OiZ8TcO_w2M-__wDYgQqu7AEAAA.H4sIAAAAAAAAAAEgAN__ctiPGDIwuVjZVEYlpLmkBJNUq6RY4gnm_J39tQghE5DfRJwCIAAAAA.3",
+      "logo": "https://logo.clearbit.com/swisslife.fr",
+      "favorite": true
+    },
+    {
+      "id": "part_eres",
+      "name": "Eres",
+      "url": "https://extranet.eres-group.com/user/login",
+      "logo": "https://logo.clearbit.com/eres-group.com",
+      "favorite": true
+    }
+  ],
+  "categories": [
+    {
+      "id": "cat_adequation",
+      "name": "Suivi d'adéquation",
+      "description": "Conformité et analyse des profils risques clients",
+      "iconName": "Scale",
+      "tools": [
+        {
+          "id": "tool_profil_risque",
+          "title": "Calculateur Profil Risque",
+          "description": "Détermination du score d'aversion au risque selon la directive MIFID II.",
+          "url": "https://ai.studio/apps/drive/1OWTmYnP0TA9RHoubXFXycAqXSY2n6L17?fullscreenApplet=true",
+          "tags": ["Conformité", "Client"],
+          "status": "live",
+          "createdAt": "2023-10-27T10:00:00.000Z"
+        },
+        {
+          "id": "tool_sim_retraite",
+          "title": "Simulateur Retraite",
+          "description": "Projection des flux de revenus futurs basée sur les tables de mortalité.",
+          "url": "#",
+          "tags": ["Simulation", "Long terme"],
+          "status": "beta",
+          "createdAt": "2023-10-27T10:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "cat_immo",
+      "name": "Immobilier & SCPI",
+      "description": "Outils de calcul de rendement locatif et démembrement",
+      "iconName": "Building",
+      "tools": []
+    },
+    {
+      "id": "cat_fisc",
+      "name": "Fiscalité",
+      "description": "IR, IFI et optimisations fiscales",
+      "iconName": "Calculator",
+      "tools": []
+    }
+  ]
+}

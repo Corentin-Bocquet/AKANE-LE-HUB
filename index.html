@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Akane Le Hub</title>
+    <meta name="description" content="Portail interne Akane Patrimoine" />
+    
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Lucide Icons CDN -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Tailwind Config -->
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            fontFamily: { sans: ['Outfit', 'sans-serif'] },
+            colors: {
+              akane: {
+                dark: '#084040',
+                darker: '#062e2e',
+                teal: '#2d8a8f',
+                tealLight: '#6dc4c9',
+                lime: '#dce843',
+                limeOriginal: '#fcfb53',
+                cream: '#feffe3',
+                slate: '#f1f5f9',
+              }
+            },
+            animation: { 'blob': 'blob 10s infinite' },
+            keyframes: {
+              blob: {
+                '0%': { transform: 'translate(0px, 0px) scale(1)' },
+                '33%': { transform: 'translate(30px, -50px) scale(1.1)' },
+                '66%': { transform: 'translate(-20px, 20px) scale(0.9)' },
+                '100%': { transform: 'translate(0px, 0px) scale(1)' },
+              }
+            }
+          }
+        }
+      }
+    </script>
+
+    <style>
+      body { background-color: #F8FAFC; color: #0f172a; }
+      .glass-panel {
+        background: rgba(255, 255, 255, 0.7);
+        backdrop-filter: blur(20px); -webkit-backdrop-filter: blur(20px);
+        border-bottom: 1px solid rgba(8, 64, 64, 0.05);
+      }
+      .glass-header {
+        background: rgba(8, 64, 64, 0.95);
+        backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px);
+        box-shadow: 0 4px 20px rgba(0, 0, 0, 0.2);
+      }
+      .glass-card {
+        background: rgba(255, 255, 255, 0.6);
+        backdrop-filter: blur(16px); -webkit-backdrop-filter: blur(16px);
+        border: 1px solid rgba(255, 255, 255, 0.8);
+        transition: all 0.3s ease;
+      }
+      .glass-card:hover { transform: translateY(-4px); background: white; border-color: #6dc4c9; }
+      .liquid-text {
+        background: linear-gradient(135deg, #084040 0%, #2d8a8f 100%);
+        -webkit-background-clip: text; -webkit-text-fill-color: transparent;
+      }
+    </style>
+</head>
+<body class="font-sans antialiased">
+    <!-- Liquid Background Elements -->
+    <div class="fixed inset-0 -z-10 overflow-hidden pointer-events-none">
+        <div class="absolute top-0 left-1/4 w-[600px] h-[600px] bg-akane-tealLight/10 rounded-full filter blur-[120px] animate-blob"></div>
+        <div class="absolute bottom-0 right-1/4 w-[500px] h-[500px] bg-akane-limeOriginal/20 rounded-full filter blur-[100px] animate-blob"></div>
+    </div>
+
+    <!-- Main Mounting Point -->
+    <div id="app">
+        <div class="min-h-screen flex items-center justify-center text-akane-teal font-bold tracking-widest uppercase">
+            Initialisation du Hub...
+        </div>
+    </div>
+
+    <script src="index.js"></script>
+</body>
+</html>
